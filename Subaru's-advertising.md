@@ -1,4 +1,4 @@
-# Subaru's ad strategy for their lesbian customers
+# Subaru's advertising strategy for their lesbian customers
 Since Subaru was going to focus their advertising on the more specific groups, their ads
 became more targetable. For rugged individuals, they showed that a Subaru can handle 
 tough dirt roads, for medical professionals it was that the AWD can get you to the 
