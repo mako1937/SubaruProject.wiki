@@ -1,7 +1,7 @@
 # Why/How Subaru became known to be a car for lesbians
 
 ![](https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/subaru_ad_no_tagline.png?strip=all&lossy=1&w=640&ssl=1)
-## New approach after slow sales in the 1990's:
+## New approach after slow sales in the 1990's
 
 During the 1990s, Subaru of America's management team encountered a significant 
 predicament. Despite the corporation's attempts to rejuvenate its sales by introducing 
