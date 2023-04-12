@@ -14,9 +14,9 @@ conservative customers may not be offended by the ads.[1]
 In the beginning Subaru's ads targeting Lesbian audiences were ones featuring two women
 portraying a lesbian couple. These ads did not sit well with the lesbian audience. 
 Subaru changed their strategy and instead used more subtle tactics. For example, one ad 
-showed a car with a licence plate "P-TOWN". This is a moniker for a town in 
-Massachusetts, a popular LGBTQ vacation spot. Another example was when the licence 
-plate had "XENA LVR", a female character from the TV show "XENA:Warrior Princess". 
+showed a car with a license plate "P-TOWN". This is a moniker for a town in 
+Massachusetts, a popular LGBTQ vacation spot. Another example was when the license 
+plate had "XENA LVR", a female character from the TV show "XENA: Warrior Princess". 
 In this TV show the female protagonists were hinted to be lovers.[1]
 
 ![](https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/subaru_ad_no_tagline.png?strip=all&lossy=1&w=640&ssl=1)
@@ -33,7 +33,7 @@ customers to enjoy the outdoors, but could also be hinting at coming out of the 
  
 ![](https://cdn-cf.glaad.org/files/styles/ad_library/public/full_630.jpg?itok=fYyD-0-y)
 
-This type of advertising was benefitial as it was bold enough that the target audience 
-was referenced and they were able to see it and respond to it. While simultaniously 
+This type of advertising was beneficial as it was bold enough that the target audience 
+was referenced and they were able to see it and respond to it. While simultaneously 
 subtle enough that straight audiences, and potentially offended audiences, would not 
 even notice.
